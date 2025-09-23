@@ -1,11 +1,11 @@
 import React from 'react';
-import TwoDArena from './components/TwoDArena';
+import BasicArena from './components/BasicArena';
 import './App.css';
 
 const App: React.FC = () => {
   return (
     <div className="App">
-      <TwoDArena />
+      <BasicArena />
     </div>
   );
 };
