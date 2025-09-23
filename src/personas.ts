@@ -20,7 +20,7 @@ export const personas: Persona[] = [
       'Always pay yourself first - automate your savings before spending on anything else.'
     ],
     color: '#4CAF50', // Green for conservative
-    position: [-6, 0, 0]
+    position: [-3, 0, 0]
   },
   {
     id: 'investor-ivy',
@@ -33,7 +33,7 @@ export const personas: Persona[] = [
       'Consider the opportunity cost - what else could you do with that money? Sometimes renting and investing the difference works better.'
     ],
     color: '#2196F3', // Blue for growth
-    position: [-2, 0, 0]
+    position: [-1, 0, 0]
   },
   {
     id: 'planner-priya',
@@ -46,7 +46,7 @@ export const personas: Persona[] = [
       'Consider your 5-year plan. Will you stay in this location? What\'s your career trajectory?'
     ],
     color: '#FF9800', // Orange for analytical
-    position: [2, 0, 0]
+    position: [1, 0, 0]
   },
   {
     id: 'over-analyzer-omar',
@@ -59,7 +59,7 @@ export const personas: Persona[] = [
       'Let me create a 15-variable spreadsheet to model this decision under 12 different economic scenarios...'
     ],
     color: '#9C27B0', // Purple for over-analysis
-    position: [6, 0, 0]
+    position: [3, 0, 0]
   }
 ];
 
